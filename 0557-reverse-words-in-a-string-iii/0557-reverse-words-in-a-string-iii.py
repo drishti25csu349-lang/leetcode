@@ -8,5 +8,6 @@ class Solution(object):
         reverse = []
         for word in words:
             reverse.append(word[::-1])
+            
         return" ".join(reverse)
         
